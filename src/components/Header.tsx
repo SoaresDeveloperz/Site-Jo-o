@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { site } from "@/content/site";
+import { site, waLink } from "@/content/site";
 import { Icon } from "./Icon";
 
 export function Header() {
@@ -25,10 +25,13 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="#" className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-accent to-accent-2 font-mono text-sm font-bold text-black">
-            {"</>"}
+          <span className="grid size-9 place-items-center rounded-lg bg-gradient-to-br from-accent to-accent-2 font-display text-base font-bold text-black">
+            JG
           </span>
-          {site.name}
+          <span className="leading-tight">
+            <span className="block font-display text-lg uppercase tracking-wide">{site.name}</span>
+            <span className="block text-[11px] uppercase tracking-[0.2em] text-muted">Personal trainer</span>
+          </span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -42,10 +45,12 @@ export function Header() {
             </a>
           ))}
           <a
-            href="#contato"
+            href={waLink(site.hero.ctaMessage)}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-black transition hover:brightness-110"
           >
-            {site.hero.primaryCta}
+            {site.hero.cta}
           </a>
         </nav>
 
@@ -73,11 +78,13 @@ export function Header() {
             </a>
           ))}
           <a
-            href="#contato"
+            href={waLink(site.hero.ctaMessage)}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => setOpen(false)}
             className="mt-2 block rounded-lg bg-accent px-4 py-3 text-center font-semibold text-black"
           >
-            {site.hero.primaryCta}
+            {site.hero.cta}
           </a>
         </nav>
       )}

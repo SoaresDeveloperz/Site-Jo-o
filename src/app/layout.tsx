@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Oswald } from "next/font/google";
 import { site } from "@/content/site";
 import "./globals.css";
 
@@ -13,11 +13,17 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const oswald = Oswald({
+  variable: "--font-oswald",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+});
+
 export const metadata: Metadata = {
-  title: `${site.name} — ${site.tagline}`,
+  title: `${site.fullName} | ${site.role} em Três Rios`,
   description: site.description,
   openGraph: {
-    title: site.name,
+    title: `${site.name} | ${site.role}`,
     description: site.description,
     locale: "pt_BR",
     type: "website",
@@ -32,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${oswald.variable} font-sans antialiased`}
       >
         {children}
       </body>

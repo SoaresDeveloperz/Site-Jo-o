@@ -1,175 +1,202 @@
 // Todo o texto do site fica aqui. Edite este arquivo para trocar
-// nome, serviços, preços, contatos etc. sem mexer nos componentes.
+// textos, planos, conquistas e contatos sem mexer nos componentes.
+
+const whatsapp = "5524998456741"; // só números, com DDI e DDD
+
+export function waLink(text?: string) {
+  return `https://wa.me/${whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
+}
 
 export const site = {
-  name: "João Tech",
-  tagline: "Tecnologia sob medida para o seu negócio",
+  name: "João Gabriel",
+  fullName: "João Gabriel de Oliveira",
+  role: "Personal Trainer & Coach",
   description:
-    "Desenvolvimento de sites, sistemas e automações para pequenas e médias empresas.",
-  whatsapp: "5500000000000", // só números, com DDI e DDD
-  email: "contato@exemplo.com.br",
-  city: "Sua cidade, BR",
-  instagram: "https://instagram.com/",
-  linkedin: "https://linkedin.com/",
+    "Personal trainer e consultoria online com João Gabriel de Oliveira, em Três Rios (RJ). Treinos individualizados para hipertrofia, emagrecimento, qualidade de vida e preparação para fisiculturismo.",
+  whatsapp,
+  whatsappDisplay: "(24) 99845-6741",
+  instagram: "https://instagram.com/team_joaogabriel.o",
+  instagramHandle: "@team_joaogabriel.o",
+  city: "Três Rios, RJ",
+  hours: "Todos os dias, das 06h às 22h",
+  registry: "Registro profissional RJ-072827",
 
   nav: [
     { label: "Serviços", href: "#servicos" },
-    { label: "Processo", href: "#processo" },
+    { label: "Conquistas", href: "#conquistas" },
+    { label: "Sobre", href: "#sobre" },
     { label: "Planos", href: "#planos" },
-    { label: "FAQ", href: "#faq" },
     { label: "Contato", href: "#contato" },
   ],
 
   hero: {
-    badge: "Atendendo empresas em todo o Brasil",
-    title: "Transformamos ideias em",
-    highlight: "soluções digitais",
+    badge: "Atendimento presencial em Três Rios e online para todo o Brasil",
     subtitle:
-      "Sites rápidos, sistemas sob medida e automações que economizam o tempo da sua equipe. Do primeiro rascunho até o ar — e depois dele.",
-    primaryCta: "Pedir orçamento",
-    secondaryCta: "Ver serviços",
+      "Treinos individualizados de acordo com os seus objetivos e necessidades, com acompanhamento de perto e método de quem prepara atletas para o pódio.",
+    cta: "Quero começar",
+    ctaMessage: "Olá, João! Vim pelo site e quero começar minha evolução.",
   },
 
   stats: [
-    { value: "+50", label: "projetos entregues" },
-    { value: "98%", label: "clientes satisfeitos" },
-    { value: "24h", label: "tempo de resposta" },
-    { value: "5 anos", label: "de experiência" },
+    { value: "4", label: "campeonatos com pódio em 2026" },
+    { value: "5", label: "pódios no Mr. Petrópolis 2026" },
+    { value: "4,2 mil", label: "seguidores no Instagram" },
+    { value: "06h–22h", label: "atendimento todos os dias" },
   ],
 
   services: [
     {
-      icon: "globe",
-      title: "Sites e Landing Pages",
-      text: "Sites modernos, responsivos e otimizados para o Google, feitos para converter visitantes em clientes.",
+      icon: "laptop",
+      title: "Consultoria Online",
+      text: "Treino individualizado, suporte via WhatsApp e feedback semanal, onde quer que você esteja.",
     },
     {
-      icon: "code",
-      title: "Sistemas Web",
-      text: "Painéis, agendamentos, controle de estoque e o que o seu negócio precisar, sob medida.",
+      icon: "dumbbell",
+      title: "Personal Trainer",
+      text: "Acompanhamento presencial em Três Rios, com correção de execução em cada exercício.",
     },
     {
-      icon: "bolt",
-      title: "Automações",
-      text: "Integre planilhas, WhatsApp, e-mail e ERPs para eliminar tarefas repetitivas.",
+      icon: "clipboard",
+      title: "Avaliação Física",
+      text: "Ponto de partida claro para medir sua evolução e ajustar o planejamento.",
     },
     {
-      icon: "cart",
-      title: "Lojas Virtuais",
-      text: "E-commerce completo com pagamentos, frete e gestão de pedidos.",
+      icon: "video",
+      title: "Vídeos Explicativos",
+      text: "Cada exercício do seu treino com vídeo, para você executar com técnica e segurança.",
     },
     {
-      icon: "shield",
-      title: "Suporte e Manutenção",
-      text: "Hospedagem, backups, segurança e atualizações para o seu site nunca sair do ar.",
+      icon: "heart",
+      title: "Treinamento Feminino",
+      text: "Planejamento pensado para as necessidades e objetivos do público feminino.",
     },
     {
-      icon: "chart",
-      title: "Consultoria Digital",
-      text: "Diagnóstico da sua presença online e um plano claro de próximos passos.",
+      icon: "trophy",
+      title: "Preparação para Fisiculturismo",
+      text: "Coach bodybuilder: periodização e preparação de atletas até o dia do campeonato.",
     },
   ],
+
+  goals: [
+    { icon: "flame", title: "Emagrecimento" },
+    { icon: "dumbbell", title: "Hipertrofia" },
+    { icon: "heart", title: "Qualidade de vida" },
+  ],
+
+  achievements: [
+    {
+      event: "Mr. Petrópolis 2026",
+      result: "5 pódios",
+      text: "O atleta André Reis conquistou cinco colocações no pódio sob o comando do treinador João Gabriel.",
+    },
+    {
+      event: "Mr. São Gonçalo 2026",
+      result: "Campeão",
+      text: "André Reis campeão e três pódios, com preparação comandada por João Gabriel.",
+    },
+    {
+      event: "Mr. Rio 2026",
+      result: "Pódio",
+      text: "Pódio em um dos maiores campeonatos de fisiculturismo do país, com preparação do treinador João Gabriel.",
+    },
+    {
+      event: "Mr. Campos 2026",
+      result: "3 pódios",
+      text: "Como atleta, João Gabriel subiu ao pódio três vezes em Campos dos Goytacazes.",
+    },
+  ],
+
+  press: ["Entre-Rios Jornal", "107 Sports", "Reclamações TR", "Centro Sul na Mira"],
+
+  about: {
+    paragraphs: [
+      "Sou João Gabriel de Oliveira, personal trainer e coach de Três Rios (RJ). Além de treinador, sou atleta de fisiculturismo: sei na prática o que é disciplina, constância e cada detalhe que separa o resultado mediano do resultado de verdade.",
+      "Meu trabalho é montar o treino certo para você, seja para emagrecer, ganhar massa, viver com mais saúde ou subir num palco. O resultado depende de você, e eu vou estar do seu lado em cada etapa.",
+    ],
+    credentials: [
+      "Registro profissional RJ-072827",
+      "Pós-graduação em Biomecânica e Periodização do Treinamento (em andamento)",
+      "Nutrição (em andamento)",
+      "Curso de Métodos Avançados de Treinamento de Força",
+      "Especialização em Treinamento Feminino",
+      "Coach de fisiculturismo e atleta competidor",
+    ],
+  },
+
+  consultoria: {
+    includes: [
+      "Treinos individualizados",
+      "Suporte via WhatsApp",
+      "Feedback semanal",
+      "Dieta personalizada",
+      "Vídeos explicativos dos exercícios",
+    ],
+    plans: [
+      {
+        name: "Trimestral",
+        tagline: "90 dias para iniciar a transformação que você procura.",
+        featured: false,
+      },
+      {
+        name: "Semestral",
+        tagline: "6 meses de foco para construir resultados duradouros.",
+        featured: false,
+      },
+      {
+        name: "Anual",
+        tagline: "Seu melhor investimento, com acompanhamento o ano inteiro.",
+        featured: true,
+      },
+    ],
+  },
 
   process: [
     {
-      title: "Conversa",
-      text: "Entendemos seu negócio, seus objetivos e o que precisa ser resolvido.",
+      title: "Contato",
+      text: "Você me chama no WhatsApp e conta seu objetivo, rotina e histórico.",
     },
     {
-      title: "Proposta",
-      text: "Você recebe escopo, prazo e valor fechados — sem surpresas.",
+      title: "Avaliação",
+      text: "Avaliamos seu ponto de partida para montar um plano realista.",
     },
     {
-      title: "Desenvolvimento",
-      text: "Entregas semanais para você acompanhar e opinar em cada etapa.",
+      title: "Treino sob medida",
+      text: "Você recebe o treino individualizado com vídeos explicativos.",
     },
     {
-      title: "Lançamento",
-      text: "Colocamos no ar, treinamos sua equipe e seguimos dando suporte.",
+      title: "Acompanhamento",
+      text: "Feedback semanal e ajustes constantes até chegar no resultado.",
     },
   ],
 
-  plans: [
-    {
-      name: "Essencial",
-      price: "R$ 1.490",
-      note: "pagamento único",
-      features: [
-        "Landing page de 1 página",
-        "Design responsivo",
-        "Botão de WhatsApp",
-        "SEO básico",
-        "Entrega em até 7 dias",
-      ],
-      featured: false,
-    },
-    {
-      name: "Profissional",
-      price: "R$ 3.490",
-      note: "pagamento único",
-      features: [
-        "Site com até 6 páginas",
-        "Blog ou portfólio",
-        "Formulário de contato",
-        "Google Analytics",
-        "30 dias de suporte",
-      ],
-      featured: true,
-    },
-    {
-      name: "Sob medida",
-      price: "Sob consulta",
-      note: "projeto personalizado",
-      features: [
-        "Sistemas e integrações",
-        "Lojas virtuais",
-        "Automações",
-        "Painel administrativo",
-        "Suporte contínuo",
-      ],
-      featured: false,
-    },
-  ],
+  testimonial: {
+    quote:
+      "Eu perdi 2,2 kg em 1 semana. Acho que foi um bom resultado, difícil alguém que não é atleta perder mais que isso.",
+    author: "Aluna da consultoria",
+  },
 
-  testimonials: [
-    {
-      quote:
-        "O site novo dobrou os pedidos de orçamento em dois meses. Atendimento rápido e muito atencioso.",
-      name: "Mariana S.",
-      role: "Clínica de estética",
-    },
-    {
-      quote:
-        "A automação das planilhas economiza umas 10 horas por semana da minha equipe. Valeu cada centavo.",
-      name: "Ricardo A.",
-      role: "Distribuidora",
-    },
-    {
-      quote:
-        "Entenderam exatamente o que eu precisava e entregaram antes do prazo.",
-      name: "Fernanda L.",
-      role: "Escritório de advocacia",
-    },
-  ],
+  mottos: ["Jamais desista.", "Jamais se renda."],
 
   faq: [
     {
-      q: "Quanto tempo leva para ficar pronto?",
-      a: "Landing pages ficam prontas em cerca de 7 dias. Sites completos levam de 2 a 4 semanas, e sistemas dependem do escopo.",
+      q: "Como funciona a consultoria online?",
+      a: "Você recebe um treino individualizado com vídeos explicativos, tem suporte pelo WhatsApp e envia feedback toda semana para ajustarmos o planejamento.",
     },
     {
-      q: "Preciso pagar hospedagem e domínio?",
-      a: "Sim, mas ajudamos a escolher e configurar tudo. Em muitos casos a hospedagem pode ser gratuita.",
+      q: "A consultoria online serve para quem mora fora de Três Rios?",
+      a: "Sim. A consultoria online atende alunos de qualquer cidade do Brasil.",
     },
     {
-      q: "Consigo editar o site depois?",
-      a: "Sim. Podemos entregar um painel para você editar textos e imagens, ou cuidar das alterações para você.",
+      q: "Sou iniciante. Posso começar?",
+      a: "Pode e deve. O treino é montado de acordo com o seu nível, suas necessidades e sua rotina.",
     },
     {
-      q: "Quais as formas de pagamento?",
-      a: "Pix, boleto ou cartão em até 12x. Projetos maiores podem ser divididos por etapas.",
+      q: "Quais os horários de atendimento?",
+      a: "Atendo todos os dias, das 06h às 22h. Chame no WhatsApp para verificar horários disponíveis.",
+    },
+    {
+      q: "Quanto custa?",
+      a: "Os valores variam conforme o plano e a modalidade. Me chame no WhatsApp que envio as condições atuais.",
     },
   ],
 };
-
-export type Site = typeof site;

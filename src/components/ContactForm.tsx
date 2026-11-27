@@ -1,12 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { site } from "@/content/site";
+import { site, waLink } from "@/content/site";
 import { Icon } from "./Icon";
+
+const modes = ["Consultoria online", "Personal presencial (Três Rios)", "Ainda não sei"];
 
 // Sem backend: o formulário monta uma mensagem e abre o WhatsApp.
 export function ContactForm() {
-  const [form, setForm] = useState({ name: "", service: "", message: "" });
+  const [form, setForm] = useState({ name: "", goal: "", mode: "", message: "" });
 
   function update(field: keyof typeof form) {
     return (
@@ -17,17 +19,14 @@ export function ContactForm() {
   function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     const text = [
-      `Olá! Meu nome é ${form.name}.`,
-      form.service && `Tenho interesse em: ${form.service}.`,
+      `Olá, João! Meu nome é ${form.name}.`,
+      form.goal && `Meu objetivo: ${form.goal}.`,
+      form.mode && `Tenho interesse em: ${form.mode}.`,
       form.message,
     ]
       .filter(Boolean)
       .join("\n");
-    window.open(
-      `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`,
-      "_blank",
-      "noopener,noreferrer",
-    );
+    window.open(waLink(text), "_blank", "noopener,noreferrer");
   }
 
   const field =
@@ -44,36 +43,45 @@ export function ContactForm() {
           required
           value={form.name}
           onChange={update("name")}
-          placeholder="Como podemos te chamar?"
+          placeholder="Como posso te chamar?"
           className={field}
         />
       </div>
-      <div>
-        <label htmlFor="service" className="mb-1.5 block text-sm text-muted">
-          Serviço de interesse
-        </label>
-        <select
-          id="service"
-          value={form.service}
-          onChange={update("service")}
-          className={field}
-        >
-          <option value="">Selecione (opcional)</option>
-          {site.services.map((s) => (
-            <option key={s.title}>{s.title}</option>
-          ))}
-        </select>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="goal" className="mb-1.5 block text-sm text-muted">
+            Objetivo
+          </label>
+          <select id="goal" value={form.goal} onChange={update("goal")} className={field}>
+            <option value="">Selecione</option>
+            {site.goals.map((g) => (
+              <option key={g.title}>{g.title}</option>
+            ))}
+            <option>Preparação para campeonato</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="mode" className="mb-1.5 block text-sm text-muted">
+            Modalidade
+          </label>
+          <select id="mode" value={form.mode} onChange={update("mode")} className={field}>
+            <option value="">Selecione</option>
+            {modes.map((m) => (
+              <option key={m}>{m}</option>
+            ))}
+          </select>
+        </div>
       </div>
       <div>
         <label htmlFor="message" className="mb-1.5 block text-sm text-muted">
-          Conte um pouco sobre o projeto
+          Conte um pouco sobre você (opcional)
         </label>
         <textarea
           id="message"
           rows={4}
           value={form.message}
           onChange={update("message")}
-          placeholder="O que você precisa? Tem prazo?"
+          placeholder="Já treina? Tem alguma lesão ou restrição? Qual sua rotina?"
           className={field}
         />
       </div>
