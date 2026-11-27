@@ -117,7 +117,7 @@ export default function Home() {
               {site.stats.map((s) => (
                 <div key={s.label} className="flex flex-col-reverse bg-surface p-6 text-center">
                   <dt className="mt-1 text-sm text-muted">{s.label}</dt>
-                  <dd className="font-display text-4xl font-bold text-gradient">{s.value}</dd>
+                  <dd className="whitespace-nowrap font-display text-3xl font-bold text-gradient sm:text-4xl">{s.value}</dd>
                 </div>
               ))}
             </dl>
@@ -171,6 +171,27 @@ export default function Home() {
               title="Método que leva ao pódio"
               text="Atletas preparados por João Gabriel subiram ao pódio nos principais campeonatos de fisiculturismo do Rio de Janeiro em 2026."
             />
+            <div className="mb-8 grid items-center gap-8 rounded-2xl border border-accent/40 bg-surface-2 p-8 lg:grid-cols-[1fr_1.2fr]">
+              <div>
+                <h3 className="font-display text-2xl font-bold uppercase">{site.season.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted">{site.season.text}</p>
+              </div>
+              <ul className="grid grid-cols-5 gap-2 sm:gap-3">
+                {site.season.results.map((r, i) => (
+                  <li
+                    key={r.place}
+                    className={`rounded-xl border p-2 text-center sm:p-3 ${
+                      i === 0 ? "border-accent bg-accent/10" : "border-line bg-surface"
+                    }`}
+                  >
+                    <span className="block font-display text-2xl font-bold text-gradient sm:text-3xl">
+                      {r.count}
+                    </span>
+                    <span className="block text-xs text-muted">{r.place} lugar</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {site.achievements.map((a) => (
                 <article
@@ -215,10 +236,27 @@ export default function Home() {
                   <p key={p}>{p}</p>
                 ))}
               </div>
-              <p className="mt-8 font-display text-2xl font-bold uppercase text-accent">
+              <div className="mt-8 border-l-2 border-accent pl-5">
+                {site.slogan.map((line) => (
+                  <p key={line} className="font-display text-2xl font-bold uppercase">
+                    {line}
+                  </p>
+                ))}
+              </div>
+              <p className="mt-6 font-display text-lg font-semibold uppercase text-accent">
                 {site.mottos.join(" ")}
               </p>
             </div>
+            <div className="space-y-6">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line">
+                <Image
+                  src="/fotos/sobre.jpg"
+                  alt="João Gabriel no laboratório, durante a graduação em Nutrição"
+                  fill
+                  sizes="(min-width: 1024px) 34rem, 90vw"
+                  className="object-cover object-[50%_35%]"
+                />
+              </div>
             <div className="rounded-2xl border border-line bg-surface p-8">
               <h3 className="font-display text-xl font-semibold uppercase tracking-wide">
                 Formação e qualificações
@@ -232,6 +270,7 @@ export default function Home() {
                 ))}
               </ul>
             </div>
+            </div>
           </div>
         </section>
 
@@ -240,8 +279,8 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <SectionTitle
               eyebrow="Consultoria online"
-              title="Escolha seu plano"
-              text="Acompanhamento completo de onde você estiver. Todos os planos incluem:"
+              title={site.consultoria.headline}
+              text={`${site.consultoria.text} Todos os planos incluem:`}
             />
             <ul className="-mt-8 mb-14 flex flex-wrap justify-center gap-x-6 gap-y-3">
               {site.consultoria.includes.map((i) => (

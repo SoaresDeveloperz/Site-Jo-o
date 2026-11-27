@@ -38,8 +38,8 @@ export const site = {
   },
 
   stats: [
-    { value: "4", label: "campeonatos com pódio em 2026" },
-    { value: "5", label: "pódios no Mr. Petrópolis 2026" },
+    { value: "12", label: "colocações no top 5 na temporada 2026" },
+    { value: "7", label: "pódios de atleta em 2026 (top 3)" },
     { value: "4,2 mil", label: "seguidores no Instagram" },
     { value: "06h–22h", label: "atendimento todos os dias" },
   ],
@@ -83,6 +83,18 @@ export const site = {
     { icon: "heart", title: "Qualidade de vida" },
   ],
 
+  season: {
+    title: "Temporada 2026 do atleta André Reis",
+    text: "3 competições sob a preparação de João Gabriel: Mr. Rio (junho), Mr. São Gonçalo (julho) e Mr. Petrópolis (outubro).",
+    results: [
+      { place: "1º", count: "1x" },
+      { place: "2º", count: "3x" },
+      { place: "3º", count: "3x" },
+      { place: "4º", count: "4x" },
+      { place: "5º", count: "1x" },
+    ],
+  },
+
   achievements: [
     {
       event: "Mr. Petrópolis 2026",
@@ -116,7 +128,7 @@ export const site = {
     credentials: [
       "Registro profissional RJ-072827",
       "Pós-graduação em Biomecânica e Periodização do Treinamento (em andamento)",
-      "Nutrição (em andamento)",
+      "Graduação em Nutrição (em andamento)",
       "Curso de Métodos Avançados de Treinamento de Força",
       "Especialização em Treinamento Feminino",
       "Coach de fisiculturismo e atleta competidor",
@@ -124,6 +136,8 @@ export const site = {
   },
 
   consultoria: {
+    headline: "Invista em você",
+    text: "Treinos personalizados, acompanhamento profissional e resultados reais, onde você estiver.",
     includes: [
       "Treinos individualizados",
       "Suporte via WhatsApp",
@@ -176,6 +190,7 @@ export const site = {
   },
 
   mottos: ["Jamais desista.", "Jamais se renda."],
+  slogan: ["Cuide do seu corpo.", "Fortaleça sua mente.", "Supere seus limites."],
 
   faq: [
     {
@@ -192,7 +207,7 @@ export const site = {
     },
     {
       q: "Quais os horários de atendimento?",
-      a: "Atendo todos os dias, das 06h às 22h. Chame no WhatsApp para verificar horários disponíveis.",
+      a: "Atendo todos os dias, das 06h às 22h. A agenda do presencial costuma lotar, então chame no WhatsApp para garantir seu horário.",
     },
     {
       q: "Quanto custa?",
