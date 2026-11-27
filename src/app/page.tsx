@@ -130,7 +130,7 @@ export default function Home() {
             <SectionTitle
               eyebrow="Serviços"
               title="Treino feito para você"
-              text="Treinos individualizados de acordo com seus objetivos e necessidades, presencialmente ou online."
+              text="Monto treinos individualizados de acordo com seus objetivos e necessidades, presencialmente ou online."
             />
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {site.services.map((s) => (
@@ -169,7 +169,7 @@ export default function Home() {
             <SectionTitle
               eyebrow="Conquistas"
               title="Método que leva ao pódio"
-              text="Atletas preparados por João Gabriel subiram ao pódio nos principais campeonatos de fisiculturismo do Rio de Janeiro em 2026."
+              text="Com minha preparação, meus atletas subiram ao pódio nos principais campeonatos de fisiculturismo do Rio de Janeiro em 2026."
             />
             <div className="mb-8 grid items-center gap-8 rounded-2xl border border-accent/40 bg-surface-2 p-8 lg:grid-cols-[1fr_1.2fr]">
               <div>

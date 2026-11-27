@@ -32,7 +32,7 @@ export const site = {
   hero: {
     badge: "Atendimento presencial em Três Rios e online para todo o Brasil",
     subtitle:
-      "Treinos individualizados de acordo com os seus objetivos e necessidades, com acompanhamento de perto e método de quem prepara atletas para o pódio.",
+      "Treinos individualizados de acordo com os seus objetivos e necessidades, com acompanhamento de perto e o mesmo método que uso para levar meus atletas ao pódio.",
     cta: "Quero começar",
     ctaMessage: "Olá, João! Vim pelo site e quero começar minha evolução.",
   },
@@ -53,7 +53,7 @@ export const site = {
     {
       icon: "dumbbell",
       title: "Personal Trainer",
-      text: "Acompanhamento presencial em Três Rios, com correção de execução em cada exercício.",
+      text: "Acompanho você presencialmente em Três Rios, corrigindo a execução em cada exercício.",
     },
     {
       icon: "clipboard",
@@ -73,7 +73,7 @@ export const site = {
     {
       icon: "trophy",
       title: "Preparação para Fisiculturismo",
-      text: "Coach bodybuilder: periodização e preparação de atletas até o dia do campeonato.",
+      text: "Como coach bodybuilder, cuido da periodização e da preparação do atleta até o dia do campeonato.",
     },
   ],
 
@@ -85,7 +85,7 @@ export const site = {
 
   season: {
     title: "Temporada 2026 do atleta André Reis",
-    text: "3 competições sob a preparação de João Gabriel: Mr. Rio (junho), Mr. São Gonçalo (julho) e Mr. Petrópolis (outubro).",
+    text: "Com minha preparação, o atleta disputou 3 competições: Mr. Rio (junho), Mr. São Gonçalo (julho) e Mr. Petrópolis (outubro).",
     results: [
       { place: "1º", count: "1x" },
       { place: "2º", count: "3x" },
@@ -99,22 +99,22 @@ export const site = {
     {
       event: "Mr. Petrópolis 2026",
       result: "5 pódios",
-      text: "O atleta André Reis conquistou cinco colocações no pódio sob o comando do treinador João Gabriel.",
+      text: "Com minha preparação, o atleta André Reis alcançou cinco colocações no pódio.",
     },
     {
       event: "Mr. São Gonçalo 2026",
       result: "Campeão",
-      text: "André Reis campeão e três pódios, com preparação comandada por João Gabriel.",
+      text: "Com minha preparação, o atleta André Reis foi campeão e conquistou três pódios.",
     },
     {
       event: "Mr. Rio 2026",
       result: "Pódio",
-      text: "Pódio em um dos maiores campeonatos de fisiculturismo do país, com preparação do treinador João Gabriel.",
+      text: "Com minha preparação, o atleta alcançou o pódio em um dos maiores campeonatos de fisiculturismo do país.",
     },
     {
       event: "Mr. Campos 2026",
       result: "3 pódios",
-      text: "Como atleta, João Gabriel subiu ao pódio três vezes em Campos dos Goytacazes.",
+      text: "Como atleta, subi ao pódio três vezes em Campos dos Goytacazes.",
     },
   ],
 
@@ -171,15 +171,15 @@ export const site = {
     },
     {
       title: "Avaliação",
-      text: "Avaliamos seu ponto de partida para montar um plano realista.",
+      text: "Avalio seu ponto de partida para montar um plano realista.",
     },
     {
       title: "Treino sob medida",
-      text: "Você recebe o treino individualizado com vídeos explicativos.",
+      text: "Monto seu treino individualizado, com vídeos explicativos.",
     },
     {
       title: "Acompanhamento",
-      text: "Feedback semanal e ajustes constantes até chegar no resultado.",
+      text: "Acompanho seu feedback toda semana e ajusto o plano até você chegar no resultado.",
     },
   ],
 
@@ -195,15 +195,15 @@ export const site = {
   faq: [
     {
       q: "Como funciona a consultoria online?",
-      a: "Você recebe um treino individualizado com vídeos explicativos, tem suporte pelo WhatsApp e envia feedback toda semana para ajustarmos o planejamento.",
+      a: "Eu monto seu treino individualizado com vídeos explicativos, te dou suporte pelo WhatsApp e, com o seu feedback semanal, ajusto o planejamento.",
     },
     {
       q: "A consultoria online serve para quem mora fora de Três Rios?",
-      a: "Sim. A consultoria online atende alunos de qualquer cidade do Brasil.",
+      a: "Sim. Pela consultoria online eu atendo alunos de qualquer cidade do Brasil.",
     },
     {
       q: "Sou iniciante. Posso começar?",
-      a: "Pode e deve. O treino é montado de acordo com o seu nível, suas necessidades e sua rotina.",
+      a: "Pode e deve. Eu monto o treino de acordo com o seu nível, suas necessidades e sua rotina.",
     },
     {
       q: "Quais os horários de atendimento?",
