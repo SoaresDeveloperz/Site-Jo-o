@@ -453,6 +453,17 @@ export default function Home() {
             <Icon name="instagram" className="size-4" /> {site.instagramHandle}
           </a>
         </div>
+        <div className="mx-auto mt-8 flex max-w-6xl items-center justify-center gap-3 px-4 text-xs text-muted/70 sm:px-6">
+          <span>Site desenvolvido por</span>
+          <Image
+            src="/rubrica.png"
+            alt="Rubrica do desenvolvedor"
+            width={126}
+            height={160}
+            unoptimized
+            className="h-16 w-auto opacity-70 transition hover:opacity-100"
+          />
+        </div>
       </footer>
 
       {/* Botão flutuante de WhatsApp */}
